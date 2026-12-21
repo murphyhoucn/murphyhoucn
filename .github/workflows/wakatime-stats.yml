@@ -8,9 +8,13 @@ on:
 jobs:
   update-readme:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: anmol098/waka-readme-stats@master
         with:
+          # 注意：WakaTime 自 2026-11-01 起限制 API Key 只能用于编辑器插件，
+          # WAKATIME_API_KEY secret 需填写 https://wakatime.com/oauth 生成的 Personal OAuth Access Token
           wakatime_api_key: ${{ secrets.WAKATIME_API_KEY }}
           gh_token: ${{ secrets.GH_TOKEN }}
           
@@ -39,8 +43,8 @@ jobs:
           SHOW_LANGUAGE_PER_REPO: "False" # the number of repositories in different programming languages and frameworks.
 
           # --- 数量限制 ---
-          MAX_PROJECT_LINES: 6        # 只显示前 6 个项目
-          MAX_LANGUAGE_LINES: 4       # 只显示前 4 种语言
+          # 该 Action 当前不支持按项目/语言数量截断（MAX_PROJECT_LINES / MAX_LANGUAGE_LINES 是无效输入，会触发告警）
+          # MAX_REPOS: 0              # 最多获取多少个 GitHub 仓库，0 表示不限制
           
           # --- 隐私隐藏 ---
           # 如果你有不想让别人看见的项目，写在这里
