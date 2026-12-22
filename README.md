@@ -122,52 +122,52 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   36.92 % 
-Markdown                 4 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   36.23 % 
-Text                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
-JavaScript               40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
-Python                   38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Other                    3 hrs 20 mins       █████████████░░░░░░░░░░░░   50.52 % 
+Markdown                 3 hrs 1 min         ███████████░░░░░░░░░░░░░░   45.59 % 
+Text                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Python                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Bash                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 
 🔥 Editors: 
-Zed                      10 hrs 46 mins      ███████████████████████░░   92.24 % 
-ZCode                    45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-Antigravity Desktop      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Zed                      5 hrs 43 mins       ██████████████████████░░░   86.33 % 
+ZCode                    45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+Antigravity Desktop      8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 🐱‍💻 Projects: 
-home@JN+OUC              2 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   25.10 % 
-Stable-Network           2 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
-MoneyKeeper-Analyze      1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
-MLLM-Carina@JN           1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
-README.md                45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+home@JN+OUC              2 hrs 55 mins       ███████████░░░░░░░░░░░░░░   44.26 % 
+Stable-Network           1 hr 56 mins        ███████░░░░░░░░░░░░░░░░░░   29.37 % 
+README.md                45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Unknown Project          24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+MEMORY.md                18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
 
 💻 Operating System: 
-Windows                  11 hrs 40 mins      █████████████████████████   100.00 % 
+Windows                  6 hrs 37 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 37 mins (99.51%)
+⏱ AI Coding Time: 6 hrs 34 mins (99.14%)
 
-✍️ 10,963 lines written by AI, 12 lines written by hand (99.89% AI-written)
+✍️ 2,500 lines written by AI, 12 lines written by hand (99.52% AI-written)
 
-🔤 10,784,078 Input Tokens, 1,921,056 Output Tokens
+🔤 4,284,301 Input Tokens, 439,568 Output Tokens
 
-💵 $1060.21 Estimated AI Cost This Week
+💵 $550.04 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 121 AI Prompts
+🧠 14 AI Sessions, 73 AI Prompts
 
-GLM                      8,689 lines         ████████████████████░░░░░   79.26 % 
-DeepSeek                 2,274 lines         █████░░░░░░░░░░░░░░░░░░░░   20.74 % 
+GLM                      1,576 lines         ████████████████░░░░░░░░░   62.19 % 
+DeepSeek                 958 lines           █████████░░░░░░░░░░░░░░░░   37.81 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.89% of written lines came from AI
-📄 Detailed Prompter — average 758 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.11% of changed lines were hand-edited
+🤖 AI-Driven — 99.52% of written lines came from AI
+📝 Concise Prompter — average 205 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.48% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 05:14:23 UTC
+ Last Updated on 22/12/2026 06:30:42 UTC
 <!--END_SECTION:waka-->
