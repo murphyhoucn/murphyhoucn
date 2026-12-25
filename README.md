@@ -122,52 +122,44 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    12 hrs 7 mins       ███████████████████████░░   93.83 % 
-JavaScript               32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
-SSH Config               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-Markdown                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
-Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Other                    8 hrs 9 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity Desktop      5 hrs 49 mins       ███████████░░░░░░░░░░░░░░   45.04 % 
-Zed                      3 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   27.88 % 
-Antigravity              3 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   27.08 % 
+Antigravity Desktop      4 hrs 21 mins       █████████████░░░░░░░░░░░░   53.34 % 
+Antigravity              3 hrs 29 mins       ███████████░░░░░░░░░░░░░░   42.86 % 
+Zed                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
 
 🐱‍💻 Projects: 
-Unknown Project          9 hrs 20 mins       ██████████████████░░░░░░░   72.34 % 
-Stable-Network           1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
-README.md                38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
-draft-1e614f27-28f1-4475-25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-MEMORY.md                18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+Unknown Project          7 hrs 51 mins       ████████████████████████░   96.20 % 
+MEMORY.md                18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
 
 💻 Operating System: 
-Windows                  12 hrs 54 mins      █████████████████████████   100.00 % 
+Windows                  8 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 53 mins (99.85%)
+⏱ AI Coding Time: 8 hrs 9 mins (100.0%)
 
-✍️ 1,300 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 73,454 Input Tokens, 14,159 Output Tokens
+🔤 30,662 Input Tokens, 2,961 Output Tokens
 
-💵 $37.24 Estimated AI Cost This Week
+💵 $0.13 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 93 AI Prompts
+🧠 8 AI Sessions, 46 AI Prompts
 
-DeepSeek                 1,300 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 137 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 87 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 05:51:25 UTC
+ Last Updated on 25/12/2026 05:42:10 UTC
 <!--END_SECTION:waka-->
