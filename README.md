@@ -122,43 +122,43 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 1 min         █████████████████████████   100.00 % 
+Other                    32 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity              3 hrs 29 mins       ██████████████████████░░░   86.88 % 
-Zed                      18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-Antigravity Desktop      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Zed                      18 mins             ███████████████░░░░░░░░░░   58.02 % 
+Antigravity Desktop      11 mins             █████████░░░░░░░░░░░░░░░░   35.79 % 
+Antigravity              1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 42 mins       ███████████████████████░░   92.30 % 
-MEMORY.md                18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
+MEMORY.md                18 mins             ███████████████░░░░░░░░░░   58.02 % 
+Unknown Project          13 mins             ██████████░░░░░░░░░░░░░░░   41.98 % 
 
 💻 Operating System: 
-Windows                  4 hrs 1 min         █████████████████████████   100.00 % 
+Windows                  32 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 1 min (100.0%)
+⏱ AI Coding Time: 32 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 27,309 Input Tokens, 2,395 Output Tokens
+🔤 22,168 Input Tokens, 1,020 Output Tokens
 
-💵 $0.12 Estimated AI Cost This Week
+💵 $0.08 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 19 AI Prompts
+🧠 3 AI Sessions, 8 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 76 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 108 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 26/12/2026 05:37:48 UTC
+ Last Updated on 27/12/2026 05:28:54 UTC
 <!--END_SECTION:waka-->
