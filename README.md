@@ -122,43 +122,38 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    32 mins             █████████████████████████   100.00 % 
+Other                    18 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      18 mins             ███████████████░░░░░░░░░░   58.02 % 
-Antigravity Desktop      11 mins             █████████░░░░░░░░░░░░░░░░   35.79 % 
-Antigravity              1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
+Zed                      18 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-MEMORY.md                18 mins             ███████████████░░░░░░░░░░   58.02 % 
-Unknown Project          13 mins             ██████████░░░░░░░░░░░░░░░   41.98 % 
+MEMORY.md                18 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  32 mins             █████████████████████████   100.00 % 
+Windows                  18 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 mins (100.0%)
+⏱ AI Coding Time: 18 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 22,168 Input Tokens, 1,020 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.08 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 8 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🧠 1 AI Sessions, 5 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 108 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 119 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 05:28:54 UTC
+ Last Updated on 28/12/2026 05:57:42 UTC
 <!--END_SECTION:waka-->
