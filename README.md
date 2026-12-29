@@ -122,38 +122,45 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    18 mins             █████████████████████████   100.00 % 
+Other                    6 hrs 22 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      18 mins             █████████████████████████   100.00 % 
+Zed                      5 hrs 51 mins       ███████████████████████░░   91.97 % 
+Antigravity              30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
 
 🐱‍💻 Projects: 
-MEMORY.md                18 mins             █████████████████████████   100.00 % 
+MEMORY.md                6 hrs 4 mins        ████████████████████████░   95.27 % 
+evaluation-methodology-pr16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
+BGM                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 💻 Operating System: 
-Windows                  18 mins             █████████████████████████   100.00 % 
+Windows                  6 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 mins (100.0%)
+⏱ AI Coding Time: 6 hrs 22 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 0 Input Tokens, 0 Output Tokens
+🔤 87,423 Input Tokens, 31,368 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $0.78 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 5 AI Prompts
+🧠 10 AI Sessions, 23 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+M                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Zed                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 119 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 278 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/12/2026 05:57:42 UTC
+ Last Updated on 29/12/2026 06:55:55 UTC
 <!--END_SECTION:waka-->
