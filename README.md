@@ -87,9 +87,9 @@
 ### 📇 Waka Time
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-271%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-273%20hrs%2057%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-225%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-229%20hrs%2051%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -122,45 +122,52 @@ Sunday                   136 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    6 hrs 22 mins       █████████████████████████   100.00 % 
+Other                    21 hrs 3 mins       ██████████████████░░░░░░░   71.07 % 
+Markdown                 2 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
+TeX                      2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
+Image (png)              1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+ActionScript             46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 
 🔥 Editors: 
-Zed                      5 hrs 51 mins       ███████████████████████░░   91.97 % 
-Antigravity              30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Zed                      29 hrs 13 mins      █████████████████████████   98.62 % 
+Antigravity              24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🐱‍💻 Projects: 
-MEMORY.md                6 hrs 4 mins        ████████████████████████░   95.27 % 
-evaluation-methodology-pr16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
-BGM                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+MEMORY.md                7 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   26.17 % 
+Stable-Network           5 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
+Unknown Project          5 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+evaluation-methodology-pr2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+Cache@JN                 1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
 
 💻 Operating System: 
-Windows                  6 hrs 22 mins       █████████████████████████   100.00 % 
+Windows                  29 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 22 mins (100.0%)
+⏱ AI Coding Time: 28 hrs 52 mins (97.43%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 4,970 lines written by AI, 67 lines written by hand (98.67% AI-written)
 
-🔤 87,423 Input Tokens, 31,368 Output Tokens
+🔤 1,596,901 Input Tokens, 159,176 Output Tokens
 
-💵 $0.78 Estimated AI Cost This Week
+💵 $56.65 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 23 AI Prompts
+🧠 54 AI Sessions, 254 AI Prompts
 
+GLM                      4,334 lines         ██████████████████████░░░   87.20 % 
+DeepSeek                 636 lines           ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 M                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Zed                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 278 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🤖 AI-Driven — 98.67% of written lines came from AI
+📝 Concise Prompter — average 220 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 1.41% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 06:55:55 UTC
+ Last Updated on 30/12/2026 05:59:18 UTC
 <!--END_SECTION:waka-->
